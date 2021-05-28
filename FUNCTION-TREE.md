@@ -1,4 +1,5 @@
-                                                              AUTOMATIC CUP CRUSHING MACHINE 
+                                     
+#  AUTOMATIC CUP CRUSHING MACHINE                        
 
 
 
@@ -12,3 +13,5 @@
 |maintain them in a track| count the number of cups|notification for every 500 cups being crushed||
 |  |final crush for already crushed cups  to give a final shape|during power cut||
 |  |  reject the already crushed cups|||
+
+
