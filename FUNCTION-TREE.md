@@ -7,6 +7,7 @@
 |MANAGE CUPS                    |  CRUSHING                 |  INDICATIONS                         |  DISPOSAL                                   |
 |-------------------------------|---------------------------|-------------------------------------|--------------------------------------------|
 |||||  
+|||||
 |sense the incoming cups| crush the cup|presence of cup|dispose in a container||
 |carry cups to the crusher|  crush in solid/powder form|voice message for completion||
 |dispose to an storage after being crushed| crush with low power for paper cups and high for other types|notification for some defect||
