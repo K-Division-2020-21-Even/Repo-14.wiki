@@ -13,7 +13,7 @@ TEAM-14
 ||||
 ||||
 |CONSTRAINTS|	what should be the maximum weight of the machine?|	less than 3kg's|
-|   |how many cups do you expect from the machine to crush?	|3 at a time would better.|
+|   |how many cups do you expect from the machine to crush?	|3 at a time would be better.|
 |   |either electrical or battery driven?|	electrical.|
 ||how fast should the process be completed|	less than an hour.|
 ||what should be the size of the machine? **(needs market survey)**.|	small as possible.|
