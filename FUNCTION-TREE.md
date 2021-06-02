@@ -1,6 +1,10 @@
                                      
 #  AUTOMATIC CUP CRUSHING MACHINE                        
-
+### Main functions identified. 
+### * Manage cups
+### * Crushing
+### * Indications
+### * Disposal
 
 
 
