@@ -4,10 +4,10 @@ TEAM-14
 
 |O/C/F|	Questions|	Answers|
 |  ---|  ------  |   -------   |
-|OBJECTIVES|how should be the outlook of cup crushing machine?|	aesthetic,portable and good looking.|
-| |what type of finishing do you except?	     |solid type is okay but, powder type would surve the best.|
+|OBJECTIVES| how should be the outlook of cup crushing machine?|	aesthetic ,portable and good looking.|
+| |what type of finishing do you except?	     |solid type is okay but, powder type would serve the best.|
 ||expected features for kid's safe?|	crusher has to be hidden within the machine.|
-||types of cups that crusher would be able to crush?|	mainly papercups and plastic cups and hardly few steel cups is okay.|
+||types of cups that crusher would be able to crush?|	mainly paper cups and plastic cups and hardly few steel cups is okay.|
 ||should the machine be portable or fixed?	|no, it should be portable.|
 ||||
 ||||
