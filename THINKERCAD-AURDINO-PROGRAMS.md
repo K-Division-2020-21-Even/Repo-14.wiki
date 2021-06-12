@@ -50,3 +50,65 @@ digitalWrite(green,LOW);//STOP BLINK<br/>
 <br/>
 }
 
+
+# 2.a<br/>
+![2021-06-11-14-07-19](https://user-images.githubusercontent.com/83573653/121768187-830c4480-cb7a-11eb-9d1e-9c9a0a2fd92d.png)
+<br/>
+// Arduino Two Way Traffic Light by Average Education<br/>
+<br/>
+// Traffic light one<br/>
+int red1 = 10;<br/>
+int yellow1 = 9;<br/>
+int green1 = 8;<br/>
+<br/>
+// Traffic light two<br/>
+int red2 = 13;<br/>
+int yellow2 = 12;<br/>
+int green2 = 11;<br/>
+<br/>
+void setup () {<br/>
+// Traffic light one<br/>
+pinMode (red1, OUTPUT);<br/>
+pinMode (yellow1, OUTPUT);<br/>
+pinMode (green1, OUTPUT);<br/>
+<br/>
+// Traffic light two<br/>
+pinMode (red2, OUTPUT);<br/>
+pinMode (yellow2, OUTPUT);<br/>
+pinMode (green2, OUTPUT);<br/>
+}<br/>
+void loop () {<br/>
+changeLights ();<br/>
+delay(10000);<br/>
+}<br/>
+<br/>
+void changeLights () {<br/>
+// Both yellow lights turns on<br/>
+digitalWrite(green1, LOW);<br/>
+digitalWrite(yellow1, HIGH);<br/>
+digitalWrite(yellow2, HIGH);<br/>
+delay (7000);<br/>
+<br/>
+// turns off both yellow and turns on red1 and green2<br/>
+digitalWrite(yellow1, LOW);<br/>
+digitalWrite(red1, HIGH);<br/>
+digitalWrite(yellow2, LOW);<br/>
+digitalWrite(red2, LOW);<br/>
+digitalWrite(green2, HIGH);<br/>
+delay(7000);<br/>
+<br/>
+// both of the yellow lights turns on<br/> 
+digitalWrite(yellow1, HIGH);<br/>
+digitalWrite(yellow2, HIGH);<br/>
+digitalWrite(green2, LOW);<br/>
+delay(3000);<br/>
+<br/>
+// turns off both yellow light and turns on grren1 and red2<br/>
+digitalWrite(green1, HIGH);<br/>
+digitalWrite(yellow1, LOW);<br/>
+digitalWrite(red1, LOW);<br/>
+digitalWrite(yellow2, LOW);<br/>
+digitalWrite(red2, HIGH);<br/>
+delay(7000);<br/>
+<br/>}
+<br/>
