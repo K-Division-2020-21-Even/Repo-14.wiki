@@ -1,6 +1,8 @@
 TEAM-14
 # NEED STATEMENT :  
-## AUTOMATIC CUP CRUSHING MACHINE
+ ## AUTOMATIC CUP CRUSHING MACHINE
+
+## Listing Objectives, Constraints and Functions
 
 |O/C/F|	Questions|	Answers|
 |  ---|  ------  |   -------   |
