@@ -50,6 +50,8 @@
 ## 4.b 1142
 ![WhatsApp Image 2021-06-14 at 7 52 57 PM](https://user-images.githubusercontent.com/83573653/121910839-d2a26a00-cd4c-11eb-83fb-65b73f0bbce7.jpeg)
 
+## 4.c 1108
+![New doc Jun 11, 2021 12 24 PM](https://user-images.githubusercontent.com/83573653/122060583-5cb10800-ce0b-11eb-9a6b-6b382157b87a.jpg)
 
 
 
