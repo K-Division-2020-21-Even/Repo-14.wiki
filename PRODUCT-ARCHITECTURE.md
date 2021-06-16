@@ -24,8 +24,40 @@
 
 
 ## HIGHEST SCORE IS GAINED BY THE FOOT OPERATED CAN CRUSHER.
-<br/>
-<br/>
+
+|design model|objective|score|justication|
+|------------|---------|-----|-----------|
+|hydraulic press|aesthetics|++|it is large with smart automation and strong enough to press|
+||cost|--|it is a large module which may cost high|
+||safety|-|it's power of crushing is high which may not be safe to expose|
+||installation|--|because of it's large size it takes more time for installation even it takes a separate channel as input |
+||dismantle|-|difficult enough to dismantle because of large module|
+||ease of use|+|it's ease to operate just user input is required |
+||maintenance|--|more care has to given for inlet pipes and outlet pies of water |
+||space|--|space consumed is large  when compared with hand press|
+|roll crusher|cost|--|it is costlier than hand press beause of it's gear |
+||safety|-|less safer because of rollers used |
+||installation|--|installation of gear takes time|
+||dismantle|-|to remove rollers whole module as to be made dismantle|
+||ease of use|+|ease automation of user input|
+||maintenance|--|difficult in maintenances because regular oil has to supplied and difficult to clean the part between the rollers |
+||space|--|space is more consumed because of two rollers and gears|
+|gravity crusher|cost|--|high than hand press because of crusher placed in a Hight|
+||safety|-|not safe because of the height that crusher is placed|
+||installation|--|difficult to install at height it require some additional equipment's to install|
+||dismantle|-|bit easier than installation agin this task requires some additional help of equipment's|
+||ease of use|+|ease automation just requires user input|
+||maintenance|--|difficult because crusher is placed at height |
+||space|--|it's a large module than hand press|
+|foot operated can crusher|cost|0|almost same as hand press|
+||safety|0|in this case it is equal safe to hand press an an handle is present in both the case's|
+||installation|0|less formalities are needed|
+||dismantle|-|ease in both the case's|
+||ease of use|+|ease to use itj ust in takes user input|
+||maintenance|--|maintainces is required because the parts used are delicate and might be small|
+||space|-|less consumedin both cases because of it's small size|
+
+
 
 # 3.FUNCTION CLUSTERING
 ![2021-06-12-12-47-53](https://user-images.githubusercontent.com/83573653/121783874-d27c6000-cbce-11eb-9e98-b31708fb58f6.png)
