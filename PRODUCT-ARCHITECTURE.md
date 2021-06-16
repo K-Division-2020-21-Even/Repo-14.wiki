@@ -3,10 +3,23 @@
 <br/>
 <br/>
 
+# 2.FUNCTION CLUSTERING
+![2021-06-12-12-47-53](https://user-images.githubusercontent.com/83573653/121783874-d27c6000-cbce-11eb-9e98-b31708fb58f6.png)
+<br/>
+<br/>
+# 3.COMBING FUNCTION TREE AND CONCEPT DESIGN :
+
+# 3 a. IDENTIFICATION OF FUNCTIONS IN PROTOTYPE 
+
+![2021-06-14-12-36-40](https://user-images.githubusercontent.com/83573653/121852567-4d4b9500-cd0d-11eb-905d-04348e42e561.png)
 
 
 
-# 2.PUGH CHART<br/>
+<br/>
+<br/>
+
+
+# 4.PUGH CHART<br/>
 
 |DESIGN OBJECTIVES|WEIGHTAGE|HYDRAULIC PRESS|HAND PRESS|ROLLER CRUSHER|GRAVITY CRUSHER|FOOT OPERATED CAN CRUSHER|
 |-----------------|---------|-----          |----------|--------------|---------------|-------------------------|
@@ -65,22 +78,9 @@
 
 
 
-# 3.FUNCTION CLUSTERING
-![2021-06-12-12-47-53](https://user-images.githubusercontent.com/83573653/121783874-d27c6000-cbce-11eb-9e98-b31708fb58f6.png)
-<br/>
-<br/>
-# 4.COMBING FUNCTION TREE AND CONCEPT DESIGN :
-
-# 4 a. IDENTIFICATION OF FUNCTIONS IN PROTOTYPE 
-
-![2021-06-14-12-36-40](https://user-images.githubusercontent.com/83573653/121852567-4d4b9500-cd0d-11eb-905d-04348e42e561.png)
 
 
-
-<br/>
-<br/>
-
-# 4.INTRACTIONS BETWEEN SUBSYSTEMS
+# 5.INTRACTIONS BETWEEN SUBSYSTEMS
 <br/>
 
 
