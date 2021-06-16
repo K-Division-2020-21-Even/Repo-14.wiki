@@ -62,7 +62,7 @@
 |gravity crusher|cost|--|high than hand press because of crusher placed in a Hight|
 ||safety|-|not safe because of the height that crusher is placed|
 ||installation|-|difficult to install at height it require some additional equipment's to install|
-||dismantle|-|bit easier than installation agin this task requires some additional help of equipment's|
+||dismantle|-|bit easier than installation again this task requires some additional help of equipment's|
 ||ease of use|+|ease automation just requires user input|
 ||maintenance|-|difficult because crusher is placed at height |
 ||space|-|it's a large module than hand press|
