@@ -35,6 +35,8 @@
 ||ease of use|+|it's ease to operate just user input is required |
 ||maintenance|--|more care has to given for inlet pipes and outlet pies of water |
 ||space|--|space consumed is large  when compared with hand press|
+|||||
+|||||
 |roll crusher|cost|-|it is costlier than hand press because of it's gear |
 ||safety|-|less safer because of rollers used |
 ||installation|-|installation of gear takes time|
@@ -42,6 +44,8 @@
 ||ease of use|++|ease automation of user input|
 ||maintenance|-|difficult in maintenances because regular oil has to supplied and difficult to clean the part between the rollers |
 ||space|-|space is more consumed because of two rollers and gears|
+|||||
+|||||
 |gravity crusher|cost|--|high than hand press because of crusher placed in a Hight|
 ||safety|-|not safe because of the height that crusher is placed|
 ||installation|-|difficult to install at height it require some additional equipment's to install|
@@ -49,6 +53,8 @@
 ||ease of use|+|ease automation just requires user input|
 ||maintenance|-|difficult because crusher is placed at height |
 ||space|-|it's a large module than hand press|
+|||||
+|||||
 |foot operated can crusher|cost|0|almost same as hand press|
 ||safety|0|in this case it is equal safe to hand press an an handle is present in both the case's|
 ||installation|0|less formalities are needed|
