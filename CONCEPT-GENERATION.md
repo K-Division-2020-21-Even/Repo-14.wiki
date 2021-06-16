@@ -51,7 +51,8 @@
 ![WhatsApp Image 2021-06-14 at 7 52 57 PM](https://user-images.githubusercontent.com/83573653/121910839-d2a26a00-cd4c-11eb-83fb-65b73f0bbce7.jpeg)
 
 ## 4.c 1108
-![New doc Jun 15, 2021 3 02 PM](https://user-images.githubusercontent.com/83573653/122061032-c3362600-ce0b-11eb-98d5-96862afb831b.jpg)
+![xyz](https://user-images.githubusercontent.com/83573653/122203116-567a6480-cebb-11eb-8401-b37b814bc085.jpeg)
+
 
 ## 4.d 1125
 ![2021-06-16-10-31-04](https://user-images.githubusercontent.com/83573653/122160799-2ec0d780-ce8e-11eb-9a40-766010a02120.png)
