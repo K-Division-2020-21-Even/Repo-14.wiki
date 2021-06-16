@@ -53,6 +53,9 @@
 ## 4.c 1108
 ![New doc Jun 15, 2021 3 02 PM](https://user-images.githubusercontent.com/83573653/122061032-c3362600-ce0b-11eb-98d5-96862afb831b.jpg)
 
+## 4.d 1128
+![2021-06-16-10-31-04](https://user-images.githubusercontent.com/83573653/122160799-2ec0d780-ce8e-11eb-9a40-766010a02120.png)
+
 
 
 
