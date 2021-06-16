@@ -56,7 +56,7 @@
 ## 4.d 1125
 ![2021-06-16-10-31-04](https://user-images.githubusercontent.com/83573653/122160799-2ec0d780-ce8e-11eb-9a40-766010a02120.png)
 
-## 4.e
+## 4.e 1153
 ![New doc Jun 16, 2021 10 46 AM](https://user-images.githubusercontent.com/83573653/122162081-852f1580-ce90-11eb-831a-8fa00449bf8c.jpg)
 
 
