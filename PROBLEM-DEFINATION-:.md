@@ -25,7 +25,7 @@ TEAM-14
 |15|what kind of alert do you need after completion?|	voice message.|function|
 |16|what purpose do you suggest that detectors to be in use ?	|to detect the type of cup, either steel, plastic or ceramic. And to detect the already crushed cups|function|
 |17|features related to crusher?|	silent, less power consumption.|function|
-|18|features related to sensors?|To detect the already crushed cups through sensors and able to reject such cups from being crushed|
+|18|features related to sensors?|To detect the already crushed cups through sensors and able to reject such cups from being crushed|function|
 
 
 # 1.2 Basic Survey and requirements
