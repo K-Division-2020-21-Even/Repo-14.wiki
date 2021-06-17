@@ -50,7 +50,7 @@ TEAM-14
 |06|finishing type should be of power type rather than of solid type|
 
 ## Problem definition version 1.1 :-
-Design a semi-automatic cup crushing machine which is portable, hygienic and user friendly and for safety purpose crusher has to be hidden within the machine and finishing type should be of power rather than of solid type.
+Design a semi-automatic cup crushing machine which is portable, hygienic and user friendly and crusher has to be hidden within the machine for the purpose of safety and finishing type should be of power rather than of solid type.
 
 # 1.4 Identify constraints
  ##   Table 4: Identified Constraints
@@ -64,7 +64,7 @@ Design a semi-automatic cup crushing machine which is portable, hygienic and use
 |06|weight of less than 5 kg|
 
 ## Problem definition version 1.2 :
-Design a semi-automatic bottle capping machine, which is able to crush the cups upto 75% of original dimension and it's weight is of less than 5 kg and it must be of electrical driven
+Design a semi-automatic bottle capping machine, which is of dimensions 5 cubic ft and it must be able to crush the cups upto 75% of original dimension and it's weight is of less than 5 kg with minimum cost of 5000 and it must be of electrical driven.
 
 # 1.5 Establish Functions
       ##  Table 5: Identified Functions
@@ -80,6 +80,10 @@ Design a semi-automatic bottle capping machine, which is able to crush the cups 
 ## Problem definition version 1.3 :
 
 Design a semi-automatic bottle capping machine, which is able to give an voice message after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for safety purpose and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage. machine should be able to detect the crushed cups and be able to reject them before being crushed.
+
+Final Problem defination : 
+Design a semi-automatic bottle capping machine which is portable, hygienic and user friendly and crusher has to be hidden within the machine for the purpose of safety and finishing type should be of power rather than of solid type. The machine is of dimensions 5 cubic ft and it must be able to crush the cups upto 75% of original dimension of cups and it's weight is less than 5 kg with minimum cost of 5000 and it must be of electrical driven.It must be able to give an voice message after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for  purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage. Machine should be able to detect the crushed cups and reject them before being crushed. 
+
 
 
 
