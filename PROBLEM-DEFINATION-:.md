@@ -64,5 +64,19 @@ Design a semi-automatic cup crushing machine which is portable, hygienic and use
 ## Problem definition version 1.2 :
 Design a semi-automatic bottle capping machine, which is able to crush the cups upto 75% of original dimension and it's weight is of less than 5 kg and it must be of electrical driven
 
-## PROBLEM DEFINATION : 
-Designing automatic portable cup crushing machine, which is able to crush the cups up to seventy five percent of the original dimensions of the cup and store the crushed cups in an extra storage space, Machine should be able to detect the already crushed cups and filled cups through sensors and able to reject such cups from being crushed. coming to safety of the kids an automatic belt driver should be exposed and be able to carry cups to the crusher and crusher should not be exposed, it has to be covered. Machine should be able to crush three cups at a time and cost of the machine much not exceed RS 5000, The end product after crushing should be in powder form and able to indicate after completion by a voice message. its dimension of 3x2x3 ft and weight should be less than 35kgs and it should be of electrical driven with less power consumption.
+# 1.5 Establish Functions
+      ##  Table 5: Identified Functions
+|Sl.No	|Functions|
+|-------|---------|
+|01|an automatic belt driver should be exposed and be able to carry cups to the crusher|
+|02|voice message after complication|
+|03|it should detect the type of cup, either steel, plastic or ceramic. And to detect the already crushed cups|
+|04|	silent, less power consumption|
+|05|extra storage for crushed cups depending on their sorts |
+
+## Problem definition version 1.3 :
+
+Design a semi-automatic bottle capping machine, which is able to give an voice message after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for safety purpose and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage.
+
+
+
