@@ -25,6 +25,8 @@ TEAM-14
 |15|what kind of alert do you need after completion?|	voice message.|function|
 |16|what purpose do you suggest that detectors to be in use ?	|to detect the type of cup, either steel, plastic or ceramic. And to detect the already crushed cups|function|
 |17|features related to crusher?|	silent, less power consumption.|function|
+|18|features related to sensors?|To detect the already crushed cups through sensors and able to reject such cups from being crushed|
+
 
 # 1.2 Basic Survey and requirements
  ## Table 2: Observation from a literature survey
@@ -73,10 +75,11 @@ Design a semi-automatic bottle capping machine, which is able to crush the cups 
 |03|it should detect the type of cup, either steel, plastic or ceramic. And to detect the already crushed cups|
 |04|	silent, less power consumption|
 |05|extra storage for crushed cups depending on their sorts |
+|06|To detect the already crushed cups through sensors and able to reject such cups from being crushed|
 
 ## Problem definition version 1.3 :
 
-Design a semi-automatic bottle capping machine, which is able to give an voice message after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for safety purpose and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage.
+Design a semi-automatic bottle capping machine, which is able to give an voice message after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for safety purpose and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage. machine should be able to detect the crushed cups and be able to reject them before being crushed.
 
 
 
